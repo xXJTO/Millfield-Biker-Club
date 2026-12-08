@@ -1,0 +1,407 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse Millfield Biker Club merchandise.">
+    <title>Merchandise | Millfield Biker Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Millfield Biker Club home">
+            <img src="images/logo.png" alt="Millfield Biker Club logo">
+        </a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="merchandise.html" aria-current="page">Merchandise</a>
+            <a href="services.html">Services</a>
+            <a href="news-events.html">News &amp; Events</a>
+            <a class="nav-contact" href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="shop-page section-wrap">
+        <section class="shop-heading">
+            <p class="eyebrow">Wear your club colours</p>
+            <h1>Club merchandise</h1>
+            <p>Browse Millfield Biker Club gear and add items to your basket.</p>
+        </section>
+
+        <div class="shop-layout">
+            <aside class="shop-filters" aria-label="Filter products">
+                <h2>Categories</h2>
+
+                <label class="filter-option">
+                    <input type="checkbox" value="badges"><span>Badges</span>
+                </label>
+                <label class="filter-option">
+                    <input type="checkbox" value="clothing"><span>Clothing</span>
+                </label>
+                <label class="filter-option">
+                    <input type="checkbox" value="gloves"><span>Gloves</span>
+                </label>
+                <label class="filter-option">
+                    <input type="checkbox" value="helmets"><span>Helmets</span>
+                </label>
+                <label class="filter-option">
+                    <input type="checkbox" value="collectables"><span>Collectables</span>
+                </label>
+
+                <button class="clear-filters" id="clear-filters" type="button">
+                    Clear filters
+                </button>
+            </aside>
+
+            <section class="shop-products" aria-label="Club merchandise">
+                <div class="shop-toolbar">
+                    <h2>Shop the collection</h2>
+                    <p id="product-count" aria-live="polite">Showing 6 products</p>
+                </div>
+
+                <div class="product-grid">
+                    <article class="product-card"
+                             data-id="club-tshirt"
+                             data-name="Club T-shirt"
+                             data-price="20"
+                             data-category="clothing">
+                        <img class="product-image" src="images/T-shirt.png" alt="Millfield Biker Club T-shirt">
+                        <div class="product-info">
+                            <p class="product-category">Clothing</p>
+                            <h3>Club T-shirt</h3>
+                            <p>Comfortable everyday club wear.</p>
+                            <div class="product-bottom">
+                                <span class="product-price">£20.00</span>
+                                <button class="button button-red add-to-basket" type="button">Add to basket</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                             data-id="club-hoodie"
+                             data-name="Club Hoodie"
+                             data-price="35"
+                             data-category="clothing">
+                        <img class="product-image" src="images/Hoodie.png" alt="Millfield Biker Club hoodie">
+                        <div class="product-info">
+                            <p class="product-category">Clothing</p>
+                            <h3>Club Hoodie</h3>
+                            <p>A warm layer for cooler rides.</p>
+                            <div class="product-bottom">
+                                <span class="product-price">£35.00</span>
+                                <button class="button button-red add-to-basket" type="button">Add to basket</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                             data-id="club-helmet"
+                             data-name="Club Helmet"
+                             data-price="120"
+                             data-category="helmets">
+                        <img class="product-image" src="images/Helmet.png" alt="Millfield Biker Club helmet">
+                        <div class="product-info">
+                            <p class="product-category">Helmets</p>
+                            <h3>Club Helmet</h3>
+                            <p>Club-branded helmet for the road.</p>
+                            <div class="product-bottom">
+                                <span class="product-price">£120.00</span>
+                                <button class="button button-red add-to-basket" type="button">Add to basket</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                             data-id="riding-gloves"
+                             data-name="Riding Gloves"
+                             data-price="28"
+                             data-category="gloves">
+                        <img class="product-image" src="images/Gloves.png" alt="Riding gloves">
+                        <div class="product-info">
+                            <p class="product-category">Gloves</p>
+                            <h3>Riding Gloves</h3>
+                            <p>A practical pair for club rides.</p>
+                            <div class="product-bottom">
+                                <span class="product-price">£28.00</span>
+                                <button class="button button-red add-to-basket" type="button">Add to basket</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                             data-id="club-badge"
+                             data-name="Club Badge"
+                             data-price="5"
+                             data-category="badges">
+                        <img class="product-image" src="images/Badge.png" alt="Millfield Biker Club badge">
+                        <div class="product-info">
+                            <p class="product-category">Badges</p>
+                            <h3>Club Badge</h3>
+                            <p>A small badge to show your club colours.</p>
+                            <div class="product-bottom">
+                                <span class="product-price">£5.00</span>
+                                <button class="button button-red add-to-basket" type="button">Add to basket</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                             data-id="club-mug"
+                             data-name="Club Mug"
+                             data-price="12"
+                             data-category="collectables">
+                        <img class="product-image" src="images/Mug.png" alt="Millfield Biker Club mug">
+                        <div class="product-info">
+                            <p class="product-category">Collectables</p>
+                            <h3>Club Mug</h3>
+                            <p>A club mug for home or the garage.</p>
+                            <div class="product-bottom">
+                                <span class="product-price">£12.00</span>
+                                <button class="button button-red add-to-basket" type="button">Add to basket</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <p class="no-products" id="no-products" hidden>
+                    No products match those categories. Try clearing the filters.
+                </p>
+            </section>
+        </div>
+
+        <section class="basket-section" aria-labelledby="basket-title">
+            <div class="basket-heading">
+                <div>
+                    <p class="eyebrow">Your selections</p>
+                    <h2 id="basket-title">Basket &amp; order request</h2>
+                </div>
+                <p class="basket-count"><span id="basket-count">0</span> items</p>
+            </div>
+
+            <p class="basket-empty" id="basket-empty">Your basket is empty.</p>
+            <ul class="basket-items" id="basket-items" aria-live="polite"></ul>
+
+            <div class="basket-summary">
+                <div class="summary-line">
+                    <span>Items subtotal</span>
+                    <strong id="basket-subtotal">£0.00</strong>
+                </div>
+                <div class="summary-line delivery-line">\
+                    <span>Delivery</span>
+                    <span>To be confirmed by the club</span>
+                </div>
+                <div class="summary-line summary-total">
+                    <span>Order total</span>
+                    <strong id="basket-total">£0.00</strong>
+                </div>
+                <p class="delivery-note">
+                    The total shown is for items only. The club will confirm delivery
+                    arrangements and any delivery cost.
+                </p>
+            </div>
+
+            <form class="checkout-form" id="checkout-form">
+                <h3>Request your order</h3>
+
+                <div class="checkout-fields">
+                    <div>
+                        <label for="customer-name">Name</label>
+                        <input id="customer-name" name="name" type="text" autocomplete="name" required>
+                    </div>
+                    <div>
+                        <label for="customer-email">Email address</label>
+                        <input id="customer-email" name="email" type="email" autocomplete="email" required>
+                    </div>
+                    <div class="notes-field">
+                        <label for="order-notes">Order notes <span>(optional)</span></label>
+                        <textarea id="order-notes" name="notes" rows="3"></textarea>
+                    </div>
+                </div>
+
+                <button class="button button-red checkout-button" id="checkout-button" type="submit" disabled>
+                    Prepare order email
+                </button>
+                <p class="checkout-note">This prepares an email to the club. It does not take payment.</p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="footer-brand" href="index.html">MILLFIELD <span>BIKER CLUB</span></a>
+        <p>© 2026 Millfield Biker Club</p>
+        <a href="contact.html">Contact</a>
+    </footer>
+
+    <script>
+        const storageKey = "millfield-merchandise-basket";
+        const clubEmail = "info@millfieldbikerclub.co.uk";
+        const cards = [...document.querySelectorAll(".product-card")];
+        const filters = [...document.querySelectorAll(".filter-option input")];
+        const basketList = document.querySelector("#basket-items");
+
+        let basket = {};
+        try {
+            basket = JSON.parse(localStorage.getItem(storageKey)) || {};
+        } catch {
+            basket = {};
+        }
+
+        const products = Object.fromEntries(cards.map((card) => [
+            card.dataset.id,
+            { name: card.dataset.name, price: Number(card.dataset.price) }
+        ]));
+
+        function money(amount) {
+            return new Intl.NumberFormat("en-GB", {
+                style: "currency",
+                currency: "GBP"
+            }).format(amount);
+        }
+
+        function renderBasket() {
+            basketList.replaceChildren();
+
+            let itemCount = 0;
+            let subtotal = 0;
+
+            for (const [id, quantity] of Object.entries(basket)) {
+                const product = products[id];
+                if (!product || quantity < 1) {
+                    delete basket[id];
+                    continue;
+                }
+
+                itemCount += quantity;
+                subtotal += product.price * quantity;
+
+                const item = document.createElement("li");
+                item.className = "basket-item";
+
+                const details = document.createElement("div");
+                details.className = "basket-item-details";
+
+                const name = document.createElement("strong");
+                name.textContent = product.name;
+
+                const unitPrice = document.createElement("span");
+                unitPrice.textContent = `${money(product.price)} each`;
+
+                details.append(name, unitPrice);
+
+                const lineTotal = document.createElement("strong");
+                lineTotal.textContent = money(product.price * quantity);
+
+                const controls = document.createElement("div");
+                controls.className = "quantity-controls";
+
+                const minus = document.createElement("button");
+                minus.type = "button";
+                minus.textContent = "−";
+                minus.setAttribute("aria-label", `Remove one ${product.name}`);
+                minus.addEventListener("click", () => changeQuantity(id, -1));
+
+                const quantityText = document.createElement("span");
+                quantityText.textContent = quantity;
+
+                const plus = document.createElement("button");
+                plus.type = "button";
+                plus.textContent = "+";
+                plus.setAttribute("aria-label", `Add one ${product.name}`);
+                plus.addEventListener("click", () => changeQuantity(id, 1));
+
+                controls.append(minus, quantityText, plus);
+
+                const remove = document.createElement("button");
+                remove.type = "button";
+                remove.className = "remove-item";
+                remove.textContent = "Remove";
+                remove.addEventListener("click", () => {
+                    delete basket[id];
+                    renderBasket();
+                });
+
+                const actions = document.createElement("div");
+                actions.className = "basket-item-actions";
+                actions.append(controls, remove);
+
+                item.append(details, lineTotal, actions);
+                basketList.append(item);
+            }
+
+            document.querySelector("#basket-count").textContent = itemCount;
+            document.querySelector("#basket-subtotal").textContent = money(subtotal);
+            document.querySelector("#basket-total").textContent = money(subtotal);
+            document.querySelector("#basket-empty").hidden = itemCount > 0;
+            document.querySelector("#checkout-button").disabled = itemCount === 0;
+
+            localStorage.setItem(storageKey, JSON.stringify(basket));
+        }
+
+        function changeQuantity(id, amount) {
+            basket[id] = (basket[id] || 0) + amount;
+            if (basket[id] <= 0) delete basket[id];
+            renderBasket();
+        }
+
+        document.querySelectorAll(".add-to-basket").forEach((button) => {
+            button.addEventListener("click", () => {
+                const id = button.closest(".product-card").dataset.id;
+                changeQuantity(id, 1);
+                button.textContent = "Added";
+                setTimeout(() => button.textContent = "Add to basket", 800);
+            });
+        });
+
+        function filterProducts() {
+            const selected = filters.filter((filter) => filter.checked).map((filter) => filter.value);
+            let visibleCount = 0;
+
+            cards.forEach((card) => {
+                const visible = selected.length === 0 || selected.includes(card.dataset.category);
+                card.hidden = !visible;
+                if (visible) visibleCount++;
+            });
+
+            document.querySelector("#product-count").textContent =
+                `Showing ${visibleCount} ${visibleCount === 1 ? "product" : "products"}`;
+            document.querySelector("#no-products").hidden = visibleCount !== 0;
+        }
+
+        filters.forEach((filter) => filter.addEventListener("change", filterProducts));
+
+        document.querySelector("#clear-filters").addEventListener("click", () => {
+            filters.forEach((filter) => filter.checked = false);
+            filterProducts();
+        });
+
+        document.querySelector("#checkout-form").addEventListener("submit", (event) => {
+            event.preventDefault();
+            if (Object.keys(basket).length === 0) return;
+
+            const data = new FormData(event.currentTarget);
+            const orderLines = Object.entries(basket).map(([id, quantity]) =>
+                `${quantity} x ${products[id].name} — ${money(products[id].price * quantity)}`
+            );
+            const subtotal = Object.entries(basket).reduce(
+                (sum, [id, quantity]) => sum + products[id].price * quantity,
+                0
+            );
+
+            const subject = encodeURIComponent("Millfield Biker Club merchandise order request");
+            const body = encodeURIComponent(
+                `Name: ${data.get("name")}\n` +
+                `Email: ${data.get("email")}\n\n` +
+                `Order:\n${orderLines.join("\n")}\n\n` +
+                `Items subtotal: ${money(subtotal)}\n` +
+                `Delivery: To be confirmed by the club\n\n` +
+                `Notes: ${data.get("notes") || "None"}`
+            );
+
+            window.location.href = `mailto:${clubEmail}?subject=${subject}&body=${body}`;
+        });
+
+        renderBasket();
+    </script>
+</body>
+</html>
